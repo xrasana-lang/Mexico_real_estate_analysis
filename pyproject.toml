@@ -1,10 +1,22 @@
 [project]
 name = "mexico-real-estate-analysis"
 version = "0.1.0"
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "ipykernel>=7.4.0",
     "matplotlib>=3.11.2",
-    "pandas>=3.0.6",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.4",
     "seaborn>=0.13.2",
 ]
+
+[tool.ruff]
+line-length = 88
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
